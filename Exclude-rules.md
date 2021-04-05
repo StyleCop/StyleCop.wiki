@@ -1,0 +1,1 @@
+How can you exclude certain rules so stylecop doesn't give a warning about it?
